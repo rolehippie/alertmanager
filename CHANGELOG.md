@@ -1,5 +1,19 @@
 # Changelog
 
+## [5.1.0](https://github.com/rolehippie/alertmanager/compare/v5.0.0...v5.1.0) (2026-11-30)
+
+* automated readme update [skip ci] ([c3c4800](https://github.com/rolehippie/alertmanager/commit/c3c4800b9ee578beab20475d72c438056db7daf7))
+* automated release update [skip ci] ([0a58052](https://github.com/rolehippie/alertmanager/commit/0a580526ec8630ff514bbf20fccc12a1d3667d02))
+
+### Dependencies
+
+* **minor:** update dependency community.general to >=14.1.0,<14.2.0 ([#152](https://github.com/rolehippie/alertmanager/issues/152)) ([6ba2359](https://github.com/rolehippie/alertmanager/commit/6ba2359b95ef9ee1dca94381099764465f9c390a))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#147](https://github.com/rolehippie/alertmanager/issues/147)) ([454dc20](https://github.com/rolehippie/alertmanager/commit/454dc201a39e985dee8a045b3e3b084a27975ee7))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#148](https://github.com/rolehippie/alertmanager/issues/148)) ([d2832b9](https://github.com/rolehippie/alertmanager/commit/d2832b987a5ed2dd92c623efee247aeedd61d4c6))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#149](https://github.com/rolehippie/alertmanager/issues/149)) ([ba94be6](https://github.com/rolehippie/alertmanager/commit/ba94be6fdae79fd085de6b1d8b48649b6f7a45c3))
+* **mise:** update dependency prek to v0.5.12 ([#150](https://github.com/rolehippie/alertmanager/issues/150)) ([687310f](https://github.com/rolehippie/alertmanager/commit/687310fb51444d6a45076bd274168b23949f6b35))
+* **patch:** update dependency prometheus/alertmanager to v0.35.1 ([#146](https://github.com/rolehippie/alertmanager/issues/146)) ([4fa244d](https://github.com/rolehippie/alertmanager/commit/4fa244decaed767cb248523cdf8839cd5c2ee3eb))
+
 ## [5.0.0](https://github.com/rolehippie/alertmanager/compare/v4.9.1...v5.0.0) (2026-11-16)
 
 * automated readme update [skip ci] ([fe34412](https://github.com/rolehippie/alertmanager/commit/fe3441205d57400eb676de112d37a73a59d372d8))
