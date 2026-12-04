@@ -101,7 +101,7 @@ Target system architecture of the binary
 #### Default value
 
 ```YAML
-alertmanager_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+alertmanager_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'armv5', 'armv6l': 'armv6', 'armv7l': 'armv7', 'mips': 'mips', 'mipsel': 'mipsle', 'mips64': 'mips64', 'mips64el': 'mips64le', 'ppc64': 'ppc64', 'ppc64le': 'ppc64le', 'riscv64': 'riscv64', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### alertmanager_cpu_shares
@@ -475,7 +475,7 @@ Target system architecture of the binary
 #### Default value
 
 ```YAML
-alertmanager_oauth2_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+alertmanager_oauth2_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'armv5', 'armv6l': 'armv6', 'armv7l': 'armv7', 'ppc64le': 'ppc64le', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### alertmanager_oauth2_client_id

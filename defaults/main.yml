@@ -7,7 +7,7 @@ alertmanager_installation: native
 alertmanager_version: 0.35.1
 
 # @var alertmanager_arch:description: Target system architecture of the binary
-alertmanager_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+alertmanager_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'armv5', 'armv6l': 'armv6', 'armv7l': 'armv7', 'mips': 'mips', 'mipsel': 'mipsle', 'mips64': 'mips64', 'mips64el': 'mips64le', 'ppc64': 'ppc64', 'ppc64le': 'ppc64le', 'riscv64': 'riscv64', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 
 # @var alertmanager_download:description: URL to the archive of the release to install
 alertmanager_download: "https://github.com/prometheus/alertmanager/releases/download/v{{ alertmanager_version }}/alertmanager-{{ alertmanager_version }}.linux-{{ alertmanager_arch }}.tar.gz"
@@ -177,7 +177,7 @@ alertmanager_oauth2_enabled: false
 alertmanager_oauth2_version: 7.15.6
 
 # @var alertmanager_oauth2_arch:description: Target system architecture of the binary
-alertmanager_oauth2_arch: "{{ alertmanager_arch }}"
+alertmanager_oauth2_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'armv5', 'armv6l': 'armv6', 'armv7l': 'armv7', 'ppc64le': 'ppc64le', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 
 # @var alertmanager_oauth2_enabled:description: URL of the OAuth2 Proxy to download
 alertmanager_oauth2_download: "https://github.com/oauth2-proxy/oauth2-proxy/releases/download/v{{ alertmanager_oauth2_version }}/oauth2-proxy-v{{ alertmanager_oauth2_version }}.linux-{{ alertmanager_oauth2_arch }}.tar.gz"
