@@ -1,5 +1,17 @@
 # Changelog
 
+## [5.2.0](https://github.com/rolehippie/alertmanager/compare/v5.1.0...v5.2.0) (2026-12-07)
+
+### Features
+
+* extend arch detection list to all available values ([bfdf731](https://github.com/rolehippie/alertmanager/commit/bfdf731aadc4540690efc8ac9f8df141d246b779))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#151](https://github.com/rolehippie/alertmanager/issues/151)) ([6923730](https://github.com/rolehippie/alertmanager/commit/6923730e559583cac56cfbdf9ddbfe52b0312ca6))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#154](https://github.com/rolehippie/alertmanager/issues/154)) ([71eca61](https://github.com/rolehippie/alertmanager/commit/71eca610b17e2a34358e530342d84b2190fbd0f3))
+* **mise:** update dependency prek to v0.6.0 ([#153](https://github.com/rolehippie/alertmanager/issues/153)) ([f64634d](https://github.com/rolehippie/alertmanager/commit/f64634d2a217df437cafc6e5522b8da942184c0d))
+
 ## [5.1.0](https://github.com/rolehippie/alertmanager/compare/v5.0.0...v5.1.0) (2026-11-30)
 
 * automated readme update [skip ci] ([c3c4800](https://github.com/rolehippie/alertmanager/commit/c3c4800b9ee578beab20475d72c438056db7daf7))
